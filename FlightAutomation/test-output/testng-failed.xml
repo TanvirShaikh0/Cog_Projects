@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [FlightAutomationSuite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <listeners>
+    <listener class-name="com.flightautomation.listeners.ExtentTestNGListener"/>
+  </listeners>
+  <test thread-count="5" name="FlightSearchTest(failed)">
+    <classes>
+      <class name="com.flightautomation.test.IrtcAutomationTest">
+        <methods>
+          <include name="selectDateAndClass"/>
+          <include name="tearDown"/>
+          <include name="clickSearchAndWaitForResults"/>
+          <include name="setUp"/>
+          <include name="verifyResultsAndCaptureScreenshot"/>
+          <include name="enterLocations"/>
+        </methods>
+      </class> <!-- com.flightautomation.test.IrtcAutomationTest -->
+    </classes>
+  </test> <!-- FlightSearchTest(failed) -->
+</suite> <!-- Failed suite [FlightAutomationSuite] -->
